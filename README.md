@@ -43,7 +43,19 @@ A full-stack Employee Management System that I built while learning Java full-st
 - Exception handling
 - DTO and entity mapping
 - Layered backend architecture
+## Screenshots
 
+### Employee List
+
+![Employee List](screenshots/employee-list.png)
+
+### Add Employee
+
+![Add Employee](screenshots/add-employee.png)
+
+### Update Employee
+
+![Update Employee](screenshots/update-employee.png)
 ## Running the Project Locally
 
 1. Clone this repository.
