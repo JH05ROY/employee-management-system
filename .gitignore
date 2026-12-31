@@ -1,0 +1,22 @@
+# Frontend
+node_modules/
+dist/
+
+# Backend
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# macOS files
+.DS_Store
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
